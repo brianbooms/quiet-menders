@@ -1,4 +1,6 @@
 # Quiet Menders — MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-brianbooms-quiet-menders-9bf7edb1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-brianbooms-quiet-menders-9bf7edb1)
+
 
 Privacy-preserving tools for AI agents, served over MCP Streamable HTTP.
 **Real serves, no tracking.**
